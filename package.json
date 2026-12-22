@@ -1,0 +1,7 @@
+{
+  "name": "junqi-inference-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"start": "node demo.mjs", "test": "node test/core.test.mjs"}
+}
